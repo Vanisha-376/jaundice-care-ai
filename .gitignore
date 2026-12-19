@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment secrets (NEVER commit .env)
+.env
+.env.local
+.env.production
+
+# Trained ML binaries (regenerate via train_models.py)
+backend/models/*.joblib
+backend/models/*.pkl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
